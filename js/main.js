@@ -91,7 +91,7 @@
       const list = byCat(c);
       // featured first, then mix orientations for a nicer fan
       const pick = list.slice(0, 4);
-      const thumbs = pick.map(([p], j) => `<img class="stack__th stack__th--${p.orient}" style="--j:${j}" src="${esc(p.thumb)}" alt="" loading="lazy">`).join("");
+      const thumbs = pick.map(([p], j) => `<img class="stack__th stack__th--${p.orient}" style="--j:${j}" src="${esc(p.thumb)}" alt="" decoding="async">`).join("");
       return `<button class="stack reveal-up${c === TOP ? " stack--top" : ""}" data-cat="${esc(c)}" data-cursor="Open" aria-label="Open ${esc(c)} — ${list.length} videos">
           <div class="stack__fan">${thumbs}</div>
           <div class="stack__folder">
@@ -416,6 +416,27 @@
     $$(".hero .reveal-up").forEach((el, i) => setTimeout(() => el.classList.add("in"), 500 + i * 150));
     $$(".reveal-up:not(.hero .reveal-up):not(.card), .split-words").forEach((el) => io.observe(el));
     renderStacks();
+    window.renderSideDeco && (renderSideDeco($("#about"), "a"), renderSideDeco($("#experience"), "b"));
+  }
+
+  /* ---------------- Intro: floating work cards on both sides of the photo ---------------- */
+  function renderIntroDeco() {
+    const box = $("#introDeco");
+    if (!box || box.childElementCount) return;
+    const fmt = (p) => p.w / p.h;
+    const pool = PROJECTS.map((p, i) => [p, i]).filter(([p]) => p.top).sort((a, b) => a[0].top - b[0].top);
+    const vert = pool.filter(([p]) => fmt(p) < 0.7), wide = pool.filter(([p]) => fmt(p) > 1.5);
+    const pick = [vert[0], wide[0], vert[1], wide[1], vert[2], vert[3]].filter(Boolean);
+    box.innerHTML = pick.map(([p, i], k) => {
+      const v = fmt(p) < 0.7;
+      return `<button class="ideco ideco--${k} ideco--${v ? "v" : "h"}" data-i="${i}" aria-label="Play ${esc(p.title)}" style="--d:${(k * 0.9).toFixed(1)}s">
+        <video src="${esc(p.preview || p.src)}" poster="${esc(p.thumb)}" muted loop playsinline autoplay preload="metadata"></video>
+        <span class="ideco__t">${esc(p.title.split(" — ")[0])}</span></button>`;
+    }).join("") + `<i class="kf kf--a"></i><i class="kf kf--b"></i><i class="kf kf--c"></i><i class="kf kf--d"></i>
+      <svg class="mpath mpath--l" viewBox="0 0 300 600" aria-hidden="true"><path d="M280 20 C 40 120, 260 300, 60 380 S 120 560, 20 590"/></svg>
+      <svg class="mpath mpath--r" viewBox="0 0 300 600" aria-hidden="true"><path d="M20 30 C 260 140, 40 280, 240 380 S 180 560, 280 590"/></svg>`;
+    box.addEventListener("click", (e) => { const c = e.target.closest(".ideco"); if (c) openProject(+c.dataset.i); });
+    if (reduce) $$("video", box).forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
   }
   requestAnimationFrame(loadTick);
 })();

@@ -636,3 +636,9 @@ section { position: relative; }
 
 .about--details #cvBtn2 { display: flex; width: max-content; margin: 8px auto 0; }
 .about--details #cvBtn2[hidden] { display: none; }
+
+/* lone last item in a 2-column list sits centered (2026-12) */
+.skills > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 14px) / 2); }
+.soft > :last-child:nth-child(odd), .aitools > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 10px) / 2); }
+@media (max-width: 900px) { .skills > :last-child:nth-child(odd), .soft > :last-child:nth-child(odd), .aitools > :last-child:nth-child(odd) { width: 100%; } }
+.about--details .plugins { text-align: center; }

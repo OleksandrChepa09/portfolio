@@ -1,0 +1,5 @@
+_source/
+_tools/
+*.aep
+Thumbs.db
+.DS_Store

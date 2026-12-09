@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oleksandr Chepa — Motion Designer & Video Editor</title>
+  <meta name="description" content="Oleksandr Chepa — motion designer, video editor and AI creative. Ad creatives, app promos, VFX, AI video and YouTube content.">
+  <meta property="og:title" content="Oleksandr Chepa — Motion Designer">
+  <meta property="og:description" content="Motion design, video editing, VFX and AI video portfolio.">
+  <meta property="og:image" content="assets/avatar.jpg">
+  <meta name="theme-color" content="#070b14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=33">
+</head>
+<body class="is-loading">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader__name">Oleksandr Chepa</div>
+    <div class="loader__count"><span id="loaderNum">0</span>%</div>
+    <div class="loader__bar"><i></i></div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#about" class="nav__logo" data-magnetic><span id="navName"></span></a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__status" id="navStatus"><i></i>Open to work</a>
+  </header>
+
+  <main id="top">
+    <section class="hero" hidden>
+      <video class="hero__video" id="heroVideo" muted loop playsinline preload="none"></video>
+      <div class="hero__shade"></div>
+      <canvas class="hero__bg" id="heroCanvas"></canvas>
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal-up"><span id="heroName"></span> — <span id="heroLocation"></span></p>
+        <h1 class="hero__title">
+          <span class="line"><span class="split">Motion</span></span>
+          <span class="line line--indent"><span class="split">Designer</span><span class="hero__star" aria-hidden="true">✦</span></span>
+        </h1>
+        <p class="hero__roles reveal-up" id="heroRoles"></p>
+        <div class="hero__bottom">
+          <p class="hero__headline reveal-up" id="heroHeadline"></p>
+          <button class="reel-btn" id="reelBtn" data-cursor="Play reel" data-magnetic aria-label="Play showreel">
+            <svg viewBox="0 0 200 200" class="reel-btn__ring">
+              <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <text><textPath href="#circ">PLAY SHOWREEL • PLAY SHOWREEL • PLAY SHOWREEL • </textPath></text>
+            </svg>
+            <span class="reel-btn__play">▶</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about about--intro" id="about">
+      <div class="about__center">
+        <div class="about__photo reveal-up">
+          <div class="avatar" id="avatar"></div>
+          <div class="about__badge"><i></i><span id="aboutRole"></span></div>
+        </div>
+        <h1 class="intro__name reveal-up" id="introName"></h1>
+        <p class="intro__roles reveal-up" id="introRoles"></p>
+        <p class="intro__loc reveal-up" id="introLoc"></p>
+        <div id="bio" class="bio"></div>
+        <div class="stats" id="stats"></div>
+        <div class="about__btns reveal-up">
+          <a class="btn" href="#work" data-magnetic>See my work ↓</a>
+          <a class="btn btn--ghost" id="cvBtn" href="#" download data-magnetic hidden>Download CV ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+    <section class="work" id="work">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 class="section-title split-words">Selected work</h2>
+      </div>
+      <p class="work__hint reveal-up">Pick a folder — every one opens a full collection of videos.</p>
+      <div class="stacks" id="stacks"></div>
+    </section>
+
+    <section class="about about--details" id="experience">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 class="section-title split-words">Skills &amp; experience</h2>
+      </div>
+      <div class="about__wrap">
+        <div class="about__text">
+          <h3 class="mini-title reveal-up">Skills</h3>
+          <div class="skills" id="skills"></div>
+          <h3 class="mini-title reveal-up">Software</h3>
+          <ul class="soft" id="soft"></ul>
+          <p class="plugins reveal-up" id="plugins"></p>
+          <h3 class="mini-title reveal-up">AI tools</h3>
+          <ul class="aitools" id="aitools"></ul>
+          <h3 class="mini-title reveal-up">AI models</h3>
+          <ul class="models" id="models"></ul>
+          <h3 class="mini-title reveal-up">Experience</h3>
+          <ul class="exp" id="exp"></ul>
+          <div class="facts">
+            <div class="reveal-up"><h3 class="mini-title">Education</h3><p id="edu"></p></div>
+            <div class="reveal-up"><h3 class="mini-title">Languages</h3><p id="langs"></p></div>
+          </div>
+          <a class="btn btn--ghost reveal-up" id="cvBtn2" href="#" download data-magnetic hidden>Download CV ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="contact__eyebrow reveal-up">Have a project or a role in mind?</p>
+      <h2 class="contact__title split-words">Let's make it move.</h2>
+      <button class="contact__mail" id="mailBtn" data-cursor="Copy" data-magnetic>
+        <span id="mailText"></span><em>↗</em>
+      </button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> <span id="footName"></span></span>
+    <span id="clock"></span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <div class="folder" id="folder" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="folder__head">
+      <button class="folder__back" id="folderBack" data-magnetic>← Back</button>
+      <div class="folder__title"><span class="folder__num" id="folderNum"></span><h2 id="folderTitle"></h2></div>
+      <div class="folder__tabs" id="folderTabs"></div>
+    </div>
+    <div class="folder__body" id="folderBody"><div class="gallery" id="gallery"></div></div>
+  </div>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__bg" data-close></div>
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <div class="modal__box">
+      <div class="modal__stage"><div class="modal__player" id="player"></div></div>
+      <div class="modal__side">
+        <div class="modal__info" id="modalInfo"></div>
+        <div class="modal__nav">
+          <button id="prevBtn">← Prev</button>
+          <button id="nextBtn">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Email copied</div>
+
+  <script src="data/portfolio.js?v=33"></script>
+  <script src="data/projects.js?v=33"></script>
+  <script src="js/main.js?v=33"></script>
+</body>
+</html>

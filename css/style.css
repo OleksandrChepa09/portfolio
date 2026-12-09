@@ -653,3 +653,6 @@ section { position: relative; }
 .contact::before { top: 0; bottom: 0; height: auto; max-height: none; width: min(1100px, 92vw); max-width: none;
   transform: translateX(-50%); border-radius: 0;
   background: radial-gradient(closest-side, rgba(243,222,152,.12), rgba(92,122,190,.08) 50%, transparent 100%); }
+
+/* education & languages centered in their columns (2026-12) */
+.about--details .facts > * { text-align: center; }

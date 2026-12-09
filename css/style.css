@@ -656,3 +656,6 @@ section { position: relative; }
 
 /* education & languages centered in their columns (2026-12) */
 .about--details .facts > * { text-align: center; }
+
+/* AI model chips centered (2026-12) */
+.about--details .models { justify-content: center; }

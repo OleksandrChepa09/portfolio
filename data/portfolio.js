@@ -65,7 +65,7 @@ window.PORTFOLIO = {
   models: ["GPT", "Claude", "Gemini", "Grok", "Veo", "Seedance", "Kling", "Nano Banana Pro", "Sora"],
 
   experience: [
-    { years: "2025 — Now", title: "Motion Designer", place: "Confidential company (NDA) · Remote",
+    { years: "2025 — 2026", title: "Motion Designer", place: "Confidential company (NDA) · Remote",
       text: "9:16 video ad creatives for TikTok, Instagram and Meta, built from scratch — from idea to export.",
       points: [
         "Visual concepts and storyboards; assets generated with Veo, Seedance, Grok and Nano Banana Pro; ChatGPT, Claude, Gemini and Codex for ideation, copywriting and scripting",

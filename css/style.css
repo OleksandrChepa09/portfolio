@@ -642,3 +642,14 @@ section { position: relative; }
 .soft > :last-child:nth-child(odd), .aitools > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 10px) / 2); }
 @media (max-width: 900px) { .skills > :last-child:nth-child(odd), .soft > :last-child:nth-child(odd), .aitools > :last-child:nth-child(odd) { width: 100%; } }
 .about--details .plugins { text-align: center; }
+
+/* spacing fixes (2026-12): marquee off the buttons, CV button centered between languages and contact, glow not cut */
+.about--intro { padding-bottom: 72px; }
+.work { padding-top: clamp(64px, 7vw, 100px); }
+.about--details { padding-bottom: 0; }
+.about--details .facts { margin-bottom: 0; }
+.about--details #cvBtn2 { margin: 72px auto 0; }
+.contact { padding-top: 72px; }
+.contact::before { top: 0; bottom: 0; height: auto; max-height: none; width: min(1100px, 92vw); max-width: none;
+  transform: translateX(-50%); border-radius: 0;
+  background: radial-gradient(closest-side, rgba(243,222,152,.12), rgba(92,122,190,.08) 50%, transparent 100%); }

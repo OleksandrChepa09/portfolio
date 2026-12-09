@@ -659,3 +659,45 @@ section { position: relative; }
 
 /* AI model chips centered (2026-12) */
 .about--details .models { justify-content: center; }
+
+/* ---------- Responsive pass (2026-12): tablet & phone ---------- */
+@media (max-width: 900px) {
+  .nav__links { display: flex; gap: 18px; font-size: 14px; }
+  .skills, .soft, .aitools { grid-template-columns: repeat(2, 1fr); }
+  .stacks { gap: 28px 20px; }
+  .section-head { margin-bottom: 32px; }
+}
+@media (max-width: 600px) {
+  .skills, .soft, .aitools { grid-template-columns: 1fr; }
+  .skills > :last-child:nth-child(odd), .soft > :last-child:nth-child(odd), .aitools > :last-child:nth-child(odd) { width: 100%; }
+}
+@media (max-width: 520px) {
+  /* nav: links only, centred */
+  .nav { justify-content: center; }
+  .nav__logo, .nav__status { display: none; }
+  .nav__links { gap: 20px; font-size: 14px; }
+  /* intro */
+  .about--intro { padding-top: 92px; padding-bottom: 56px; }
+  .about--intro .about__photo { width: 170px; margin-bottom: 34px; }
+  .intro__name { font-size: 8.6vw; letter-spacing: -.03em; }
+  .intro__roles { font-size: 11px; letter-spacing: .12em; line-height: 1.6; }
+  .intro__loc { margin-bottom: 24px; }
+  .about--intro .bio p { font-size: 17px; }
+  .about--intro .bio p + p { font-size: 15px; }
+  .about--intro .stats { grid-template-columns: repeat(3, 1fr); margin: 22px 0 26px; }
+  .about--intro .stat { padding: 14px 4px; }
+  .about--intro .stat + .stat { border-top: 0; border-left: 1px solid var(--line); }
+  .about--intro .stat b { font-size: 30px; }
+  .about--intro .stat span { font-size: 11px; line-height: 1.3; display: block; margin-top: 4px; }
+  .about__btns .btn { padding: 14px 22px; }
+  /* section headings: number above title */
+  .section-head { flex-direction: column; gap: 6px; }
+  .section-title, .section-num { font-size: 8.4vw; }
+  .work, .about { padding-top: 64px; }
+  .stacks { gap: 22px; }
+  /* experience list */
+  .exp .t { font-size: 17px; }
+  .contact { padding-top: 56px; }
+  .contact__title { font-size: 10vw; }
+  .contact__mail { font-size: 14px; padding: 12px 18px; }
+}

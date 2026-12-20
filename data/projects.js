@@ -469,6 +469,26 @@ window.PROJECTS = [
   "preview": "media/teleport-effect_p.mp4"
  },
  {
+  "slug": "viral-reel-premiere-pro-edit",
+  "title": "Viral Reel — Premiere Pro Edit",
+  "category": "Video Editing",
+  "featured": true,
+  "top": 12,
+  "client": "Personal",
+  "role": "Edit, motion graphics, sound design",
+  "description": "Talking-head reel built in Premiere Pro: tight jump cuts, blur-in and glitch typography, nested camera zooms and an 'inside the edit' UI scene.",
+  "tools": [
+   "Premiere Pro"
+  ],
+  "duration": 34,
+  "w": 1080,
+  "h": 1920,
+  "orient": "v",
+  "src": "media/viral-reel-premiere-pro-edit.mp4",
+  "thumb": "media/viral-reel-premiere-pro-edit.jpg",
+  "preview": "media/viral-reel-premiere-pro-edit_p.mp4"
+ },
+ {
   "slug": "anime-edit-impact",
   "title": "Anime Edit — Impact",
   "category": "Video Editing",
@@ -695,7 +715,7 @@ window.PROJECTS = [
   "title": "Cartoon Worlds — AI Short",
   "category": "YouTube & Shorts",
   "featured": false,
-  "top": 12,
+  "top": 13,
   "client": "Social",
   "role": "AI video, edit",
   "description": "Colourful AI short travelling through cartoon worlds.",
@@ -716,7 +736,7 @@ window.PROJECTS = [
   "title": "Cartoon Farm — AI Short",
   "category": "YouTube & Shorts",
   "featured": false,
-  "top": 13,
+  "top": 14,
   "client": "Social",
   "role": "AI video, edit",
   "description": "Bright AI-generated cartoon characters on a sunny farm.",
